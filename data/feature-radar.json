@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-04T04:09:17.342Z",
+  "fetchedAt": "2026-12-05T11:50:16.661Z",
   "policy": {
     "minStars": 3000,
     "months": 3,
-    "pushedAfter": "2026-09-04",
+    "pushedAfter": "2026-09-05",
     "qualifiers": [
       "stars >= 3000",
-      "pushed_at >= 2026-09-04",
+      "pushed_at >= 2026-09-05",
       "archived == false",
       "fork == false"
     ]
@@ -40,8 +40,8 @@
           "owner": "yb2460",
           "url": "https://github.com/yb2460/harness-anything",
           "description": "Harness Anything - AI agent control hub: WPS, MS Office, Zotero, Photoshop, 47 CLI commands, 27 academic skills, SVG-to-PPTX",
-          "stars": 3314,
-          "forks": 231,
+          "stars": 3320,
+          "forks": 230,
           "openIssues": 33,
           "language": "Python",
           "topics": [
@@ -57,7 +57,7 @@
           ],
           "license": "MIT",
           "pushedAt": "2026-10-09T17:59:28Z",
-          "updatedAt": "2026-12-03T23:07:06Z",
+          "updatedAt": "2026-12-05T08:49:51Z",
           "featureScore": 6,
           "matchedTerms": [
             "cli command"
@@ -69,7 +69,7 @@
             "topic 'cli'"
           ],
           "sourceQueries": [
-            "\"cli command\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"cli command\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         },
         {
@@ -78,9 +78,9 @@
           "owner": "yt-dlp",
           "url": "https://github.com/yt-dlp/yt-dlp",
           "description": "A feature-rich command-line audio/video downloader",
-          "stars": 212717,
-          "forks": 18872,
-          "openIssues": 2765,
+          "stars": 213027,
+          "forks": 18914,
+          "openIssues": 2768,
           "language": "Python",
           "topics": [
             "cli",
@@ -92,8 +92,8 @@
             "yt-dlp"
           ],
           "license": "Unlicense",
-          "pushedAt": "2026-12-03T17:53:42Z",
-          "updatedAt": "2026-12-04T04:08:56Z",
+          "pushedAt": "2026-12-05T06:51:48Z",
+          "updatedAt": "2026-12-05T11:49:22Z",
           "featureScore": 5,
           "matchedTerms": [
             "seed:yt-dlp/yt-dlp"
@@ -114,9 +114,9 @@
           "owner": "google-gemini",
           "url": "https://github.com/google-gemini/gemini-cli",
           "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-          "stars": 109573,
-          "forks": 15073,
-          "openIssues": 784,
+          "stars": 109643,
+          "forks": 15087,
+          "openIssues": 799,
           "language": "TypeScript",
           "topics": [
             "ai",
@@ -128,8 +128,8 @@
             "mcp-server"
           ],
           "license": "Apache-2.0",
-          "pushedAt": "2026-12-04T01:22:16Z",
-          "updatedAt": "2026-12-04T03:58:26Z",
+          "pushedAt": "2026-12-05T01:19:21Z",
+          "updatedAt": "2026-12-05T11:41:16Z",
           "featureScore": 5,
           "matchedTerms": [
             "seed:google-gemini/gemini-cli"
@@ -150,9 +150,9 @@
           "owner": "junegunn",
           "url": "https://github.com/junegunn/fzf",
           "description": ":cherry_blossom: A command-line fuzzy finder",
-          "stars": 84789,
-          "forks": 3465,
-          "openIssues": 341,
+          "stars": 84842,
+          "forks": 3480,
+          "openIssues": 342,
           "language": "Go",
           "topics": [
             "bash",
@@ -168,7 +168,7 @@
           ],
           "license": "MIT",
           "pushedAt": "2026-12-01T05:07:35Z",
-          "updatedAt": "2026-12-04T04:08:58Z",
+          "updatedAt": "2026-12-05T11:37:10Z",
           "featureScore": 5,
           "matchedTerms": [
             "seed:junegunn/fzf"
@@ -190,8 +190,8 @@
           "url": "https://github.com/microsoft/winget-cli",
           "description": "WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface).",
           "stars": 26672,
-          "forks": 1830,
-          "openIssues": 1343,
+          "forks": 1834,
+          "openIssues": 1350,
           "language": "C++",
           "topics": [
             "command-line",
@@ -201,7 +201,7 @@
           ],
           "license": "MIT",
           "pushedAt": "2026-12-03T22:44:35Z",
-          "updatedAt": "2026-12-04T01:32:54Z",
+          "updatedAt": "2026-12-05T10:09:02Z",
           "featureScore": 5,
           "matchedTerms": [
             "cli command"
@@ -213,7 +213,7 @@
             "matches 'command'"
           ],
           "sourceQueries": [
-            "\"cli command\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"cli command\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         },
         {
@@ -222,9 +222,9 @@
           "owner": "simulot",
           "url": "https://github.com/simulot/immich-go",
           "description": "An alternative to the immich-CLI command that doesn't depend on nodejs installation. It tries its best for importing google photos takeout archives.",
-          "stars": 7273,
+          "stars": 7278,
           "forks": 289,
-          "openIssues": 307,
+          "openIssues": 316,
           "language": "Go",
           "topics": [
             "golang",
@@ -236,7 +236,7 @@
           ],
           "license": "AGPL-3.0",
           "pushedAt": "2026-11-14T18:25:12Z",
-          "updatedAt": "2026-12-03T22:11:36Z",
+          "updatedAt": "2026-12-05T08:28:19Z",
           "featureScore": 4,
           "matchedTerms": [
             "cli command"
@@ -247,7 +247,7 @@
             "matches 'command'"
           ],
           "sourceQueries": [
-            "\"cli command\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"cli command\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         }
       ]
@@ -280,9 +280,9 @@
           "owner": "karatelabs",
           "url": "https://github.com/karatelabs/karate",
           "description": "Test Automation Made Simple",
-          "stars": 9020,
+          "stars": 9022,
           "forks": 2050,
-          "openIssues": 12,
+          "openIssues": 16,
           "language": "Java",
           "topics": [
             "api-testing",
@@ -303,8 +303,8 @@
             "webdriver"
           ],
           "license": "MIT",
-          "pushedAt": "2026-11-28T21:46:21Z",
-          "updatedAt": "2026-12-03T22:23:25Z",
+          "pushedAt": "2026-12-04T15:42:13Z",
+          "updatedAt": "2026-12-05T07:06:15Z",
           "featureScore": 9,
           "matchedTerms": [
             "test automation"
@@ -318,7 +318,7 @@
             "topic 'testing'"
           ],
           "sourceQueries": [
-            "\"test automation\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"test automation\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         },
         {
@@ -327,9 +327,9 @@
           "owner": "microsoft",
           "url": "https://github.com/microsoft/playwright",
           "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
-          "stars": 101723,
-          "forks": 7058,
-          "openIssues": 27,
+          "stars": 101843,
+          "forks": 7080,
+          "openIssues": 35,
           "language": "TypeScript",
           "topics": [
             "automation",
@@ -349,8 +349,8 @@
             "webkit"
           ],
           "license": "Apache-2.0",
-          "pushedAt": "2026-12-04T02:34:04Z",
-          "updatedAt": "2026-12-04T04:06:08Z",
+          "pushedAt": "2026-12-05T09:01:46Z",
+          "updatedAt": "2026-12-05T11:36:57Z",
           "featureScore": 8,
           "matchedTerms": [
             "seed:microsoft/playwright"
@@ -373,9 +373,9 @@
           "owner": "usebruno",
           "url": "https://github.com/usebruno/bruno",
           "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
-          "stars": 48719,
-          "forks": 3210,
-          "openIssues": 2016,
+          "stars": 48741,
+          "forks": 3218,
+          "openIssues": 2023,
           "language": "JavaScript",
           "topics": [
             "api-client",
@@ -394,8 +394,8 @@
             "testing-tools"
           ],
           "license": "MIT",
-          "pushedAt": "2026-12-03T12:18:05Z",
-          "updatedAt": "2026-12-04T04:00:33Z",
+          "pushedAt": "2026-12-05T09:06:33Z",
+          "updatedAt": "2026-12-05T11:17:09Z",
           "featureScore": 8,
           "matchedTerms": [
             "seed:usebruno/bruno"
@@ -419,7 +419,7 @@
           "url": "https://github.com/robotframework/robotframework",
           "description": "Generic automation framework for acceptance testing and RPA",
           "stars": 12009,
-          "forks": 2593,
+          "forks": 2592,
           "openIssues": 339,
           "language": "Python",
           "topics": [
@@ -484,7 +484,7 @@
             "matches 'testing'"
           ],
           "sourceQueries": [
-            "\"test automation\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"test automation\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         },
         {
@@ -493,7 +493,7 @@
           "owner": "SeleniumHQ",
           "url": "https://github.com/SeleniumHQ/selenium-ide",
           "description": "Open Source record and playback test automation for the web.",
-          "stars": 3117,
+          "stars": 3118,
           "forks": 822,
           "openIssues": 445,
           "language": "TypeScript",
@@ -507,8 +507,8 @@
             "webextension"
           ],
           "license": "Apache-2.0",
-          "pushedAt": "2026-12-04T01:45:25Z",
-          "updatedAt": "2026-12-02T21:09:53Z",
+          "pushedAt": "2026-12-05T10:58:48Z",
+          "updatedAt": "2026-12-04T23:26:50Z",
           "featureScore": 3,
           "matchedTerms": [
             "test automation"
@@ -518,7 +518,7 @@
             "matches 'test automation'"
           ],
           "sourceQueries": [
-            "\"test automation\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"test automation\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         }
       ]
@@ -551,9 +551,9 @@
           "owner": "PrefectHQ",
           "url": "https://github.com/PrefectHQ/prefect",
           "description": "Prefect is a workflow orchestration framework for building resilient data pipelines in Python.",
-          "stars": 24281,
-          "forks": 2698,
-          "openIssues": 831,
+          "stars": 24287,
+          "forks": 2702,
+          "openIssues": 834,
           "language": "Python",
           "topics": [
             "automation",
@@ -572,8 +572,8 @@
             "workflow-engine"
           ],
           "license": "Apache-2.0",
-          "pushedAt": "2026-12-04T00:02:58Z",
-          "updatedAt": "2026-12-03T23:31:17Z",
+          "pushedAt": "2026-12-05T08:10:37Z",
+          "updatedAt": "2026-12-05T07:33:22Z",
           "featureScore": 22,
           "matchedTerms": [
             "seed:PrefectHQ/prefect",
@@ -590,7 +590,7 @@
             "topic 'workflow'"
           ],
           "sourceQueries": [
-            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false",
+            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false",
             "seed repository PrefectHQ/prefect"
           ]
         },
@@ -600,9 +600,9 @@
           "owner": "n8n-io",
           "url": "https://github.com/n8n-io/n8n",
           "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-          "stars": 213055,
-          "forks": 61740,
-          "openIssues": 1302,
+          "stars": 213158,
+          "forks": 61755,
+          "openIssues": 1321,
           "language": "TypeScript",
           "topics": [
             "ai",
@@ -627,8 +627,8 @@
             "workflow-automation"
           ],
           "license": "NOASSERTION",
-          "pushedAt": "2026-12-04T02:46:50Z",
-          "updatedAt": "2026-12-04T04:08:03Z",
+          "pushedAt": "2026-12-05T11:32:50Z",
+          "updatedAt": "2026-12-05T11:37:32Z",
           "featureScore": 16,
           "matchedTerms": [
             "seed:n8n-io/n8n",
@@ -643,7 +643,7 @@
             "topic 'workflow'"
           ],
           "sourceQueries": [
-            "\"workflow automation\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false",
+            "\"workflow automation\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false",
             "seed repository n8n-io/n8n"
           ]
         },
@@ -653,7 +653,7 @@
           "owner": "Netflix",
           "url": "https://github.com/Netflix/maestro",
           "description": "Maestro: Netflixs Workflow Orchestrator",
-          "stars": 3863,
+          "stars": 3862,
           "forks": 315,
           "openIssues": 37,
           "language": "Java",
@@ -681,7 +681,7 @@
           ],
           "license": "Apache-2.0",
           "pushedAt": "2026-11-06T19:34:52Z",
-          "updatedAt": "2026-12-04T00:22:42Z",
+          "updatedAt": "2026-12-05T00:58:46Z",
           "featureScore": 14,
           "matchedTerms": [
             "workflow orchestration"
@@ -698,7 +698,7 @@
             "topic 'workflow'"
           ],
           "sourceQueries": [
-            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         },
         {
@@ -707,9 +707,9 @@
           "owner": "apache",
           "url": "https://github.com/apache/airflow",
           "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
-          "stars": 47837,
-          "forks": 18486,
-          "openIssues": 1999,
+          "stars": 47847,
+          "forks": 18499,
+          "openIssues": 2021,
           "language": "Python",
           "topics": [
             "airflow",
@@ -734,8 +734,8 @@
             "workflow-orchestration"
           ],
           "license": "Apache-2.0",
-          "pushedAt": "2026-12-04T03:37:19Z",
-          "updatedAt": "2026-12-04T04:06:48Z",
+          "pushedAt": "2026-12-05T10:29:46Z",
+          "updatedAt": "2026-12-05T10:44:51Z",
           "featureScore": 13,
           "matchedTerms": [
             "seed:apache/airflow"
@@ -761,9 +761,9 @@
           "owner": "labring",
           "url": "https://github.com/labring/FastGPT",
           "description": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration.",
-          "stars": 30140,
-          "forks": 7389,
-          "openIssues": 107,
+          "stars": 30146,
+          "forks": 7388,
+          "openIssues": 101,
           "language": "TypeScript",
           "topics": [
             "agent",
@@ -778,8 +778,8 @@
             "workflow"
           ],
           "license": "NOASSERTION",
-          "pushedAt": "2026-12-04T04:08:18Z",
-          "updatedAt": "2026-12-04T03:51:47Z",
+          "pushedAt": "2026-12-05T11:50:19Z",
+          "updatedAt": "2026-12-05T06:50:28Z",
           "featureScore": 7,
           "matchedTerms": [
             "workflow orchestration"
@@ -792,7 +792,7 @@
             "topic 'workflow'"
           ],
           "sourceQueries": [
-            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         },
         {
@@ -801,9 +801,9 @@
           "owner": "activepieces",
           "url": "https://github.com/activepieces/activepieces",
           "description": "AI Agents & MCPs & AI Workflow Automation (~400 MCP servers for AI agents) AI Automation / AI Agent with MCPs AI Workflows & AI Agents MCPs for AI Agents",
-          "stars": 25862,
-          "forks": 4576,
-          "openIssues": 946,
+          "stars": 25884,
+          "forks": 4589,
+          "openIssues": 955,
           "language": "TypeScript",
           "topics": [
             "ai-agent",
@@ -821,8 +821,8 @@
             "workflows"
           ],
           "license": "NOASSERTION",
-          "pushedAt": "2026-12-03T20:54:13Z",
-          "updatedAt": "2026-12-04T03:59:51Z",
+          "pushedAt": "2026-12-05T01:27:05Z",
+          "updatedAt": "2026-12-05T11:39:58Z",
           "featureScore": 7,
           "matchedTerms": [
             "workflow automation"
@@ -835,7 +835,7 @@
             "topic 'workflow'"
           ],
           "sourceQueries": [
-            "\"workflow automation\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"workflow automation\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         },
         {
@@ -844,8 +844,8 @@
           "owner": "foryourhealth111-pixel",
           "url": "https://github.com/foryourhealth111-pixel/Vibe-Skills",
           "description": "Intelligent Skill routing and workflow orchestration for AI agents +21.12 pp reward, 29.6% tokens on SkillsBench with DeepSeekV4Flash-VE.",
-          "stars": 3857,
-          "forks": 346,
+          "stars": 3859,
+          "forks": 347,
           "openIssues": 46,
           "language": "Python",
           "topics": [
@@ -872,7 +872,7 @@
           ],
           "license": "Apache-2.0",
           "pushedAt": "2026-11-09T07:33:42Z",
-          "updatedAt": "2026-12-04T03:40:17Z",
+          "updatedAt": "2026-12-05T08:03:39Z",
           "featureScore": 7,
           "matchedTerms": [
             "workflow orchestration"
@@ -885,7 +885,7 @@
             "topic 'automation'"
           ],
           "sourceQueries": [
-            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         },
         {
@@ -894,9 +894,9 @@
           "owner": "dagucloud",
           "url": "https://github.com/dagucloud/dagu",
           "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
-          "stars": 4749,
-          "forks": 433,
-          "openIssues": 220,
+          "stars": 4757,
+          "forks": 434,
+          "openIssues": 244,
           "language": "Go",
           "topics": [
             "agentic-workflows",
@@ -921,8 +921,8 @@
             "workflow-scheduler"
           ],
           "license": "GPL-3.0",
-          "pushedAt": "2026-12-04T04:08:59Z",
-          "updatedAt": "2026-12-03T13:34:16Z",
+          "pushedAt": "2026-12-05T11:42:16Z",
+          "updatedAt": "2026-12-05T11:12:22Z",
           "featureScore": 6,
           "matchedTerms": [
             "workflow orchestration"
@@ -935,7 +935,7 @@
             "matches 'workflow'"
           ],
           "sourceQueries": [
-            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         },
         {
@@ -944,9 +944,9 @@
           "owner": "dapr",
           "url": "https://github.com/dapr/dapr",
           "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
-          "stars": 26237,
-          "forks": 2195,
-          "openIssues": 523,
+          "stars": 26232,
+          "forks": 2194,
+          "openIssues": 519,
           "language": "Go",
           "topics": [
             "ai-agents",
@@ -965,8 +965,8 @@
             "workflows"
           ],
           "license": "Apache-2.0",
-          "pushedAt": "2026-12-03T18:42:22Z",
-          "updatedAt": "2026-12-03T23:19:39Z",
+          "pushedAt": "2026-12-04T21:15:09Z",
+          "updatedAt": "2026-12-05T02:44:06Z",
           "featureScore": 5,
           "matchedTerms": [
             "workflow orchestration"
@@ -978,7 +978,7 @@
             "matches 'workflow'"
           ],
           "sourceQueries": [
-            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         },
         {
@@ -987,9 +987,9 @@
           "owner": "inngest",
           "url": "https://github.com/inngest/inngest",
           "description": "The leading workflow orchestration platform. Run stateful step functions and AI workflows on serverless, servers, or the edge.",
-          "stars": 6099,
-          "forks": 407,
-          "openIssues": 260,
+          "stars": 6100,
+          "forks": 408,
+          "openIssues": 264,
           "language": "Go",
           "topics": [
             "cli",
@@ -1002,8 +1002,8 @@
             "workflows"
           ],
           "license": "NOASSERTION",
-          "pushedAt": "2026-12-04T04:02:21Z",
-          "updatedAt": "2026-12-04T01:41:02Z",
+          "pushedAt": "2026-12-05T09:21:36Z",
+          "updatedAt": "2026-12-05T01:30:08Z",
           "featureScore": 4,
           "matchedTerms": [
             "workflow orchestration"
@@ -1014,7 +1014,7 @@
             "matches 'workflow'"
           ],
           "sourceQueries": [
-            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         },
         {
@@ -1025,7 +1025,7 @@
           "description": "Enterprise-grade AI agent framework with multi-provider LLM management, secure knowledge bases and high-precision RAG, visual workflow orchestration, and multi-agent coordination.",
           "stars": 5850,
           "forks": 1439,
-          "openIssues": 13,
+          "openIssues": 12,
           "language": "Java",
           "topics": [
             "agent",
@@ -1036,7 +1036,7 @@
           ],
           "license": "MIT",
           "pushedAt": "2026-11-19T10:18:52Z",
-          "updatedAt": "2026-12-03T15:37:00Z",
+          "updatedAt": "2026-12-05T11:07:34Z",
           "featureScore": 4,
           "matchedTerms": [
             "workflow orchestration"
@@ -1047,7 +1047,7 @@
             "matches 'workflow'"
           ],
           "sourceQueries": [
-            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         },
         {
@@ -1056,7 +1056,7 @@
           "owner": "ATH-MaaS",
           "url": "https://github.com/ATH-MaaS/ComfyUI-Copilot",
           "description": "An AI-powered custom node for ComfyUI designed to enhance workflow automation and provide intelligent assistance",
-          "stars": 5602,
+          "stars": 5603,
           "forks": 373,
           "openIssues": 55,
           "language": "TypeScript",
@@ -1077,7 +1077,7 @@
           ],
           "license": "MIT",
           "pushedAt": "2026-09-11T02:19:06Z",
-          "updatedAt": "2026-12-03T17:36:10Z",
+          "updatedAt": "2026-12-05T03:45:22Z",
           "featureScore": 4,
           "matchedTerms": [
             "workflow automation"
@@ -1088,7 +1088,7 @@
             "matches 'workflow'"
           ],
           "sourceQueries": [
-            "\"workflow automation\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"workflow automation\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         },
         {
@@ -1097,14 +1097,14 @@
           "owner": "terramate-io",
           "url": "https://github.com/terramate-io/terramate",
           "description": "Open-source Infrastructure as Code (IaC) orchestration platform: GitOps workflows, orchestration, code generation, observability, drift detection, asset management, policies, Slack notifications, and more. Integrates with Terraform, OpenTofu, Terragrunt, Kubernetes, GitHub Actions, GitLab CI/CD, BitBucket Pipelines, and any other CI/CD platform.",
-          "stars": 3649,
+          "stars": 3648,
           "forks": 131,
-          "openIssues": 102,
+          "openIssues": 103,
           "language": "Go",
           "topics": [],
           "license": "MPL-2.0",
           "pushedAt": "2026-11-09T09:07:03Z",
-          "updatedAt": "2026-12-02T19:12:09Z",
+          "updatedAt": "2026-12-05T01:57:42Z",
           "featureScore": 2,
           "matchedTerms": [
             "workflow orchestration"
@@ -1114,7 +1114,7 @@
             "matches 'workflow'"
           ],
           "sourceQueries": [
-            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"workflow orchestration\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         }
       ]
@@ -1148,9 +1148,9 @@
           "owner": "SigNoz",
           "url": "https://github.com/SigNoz/signoz",
           "description": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps.",
-          "stars": 32786,
-          "forks": 2625,
-          "openIssues": 1652,
+          "stars": 32787,
+          "forks": 2629,
+          "openIssues": 1656,
           "language": "TypeScript",
           "topics": [
             "apm",
@@ -1175,8 +1175,8 @@
             "typescript"
           ],
           "license": "NOASSERTION",
-          "pushedAt": "2026-12-03T21:36:57Z",
-          "updatedAt": "2026-12-04T02:14:57Z",
+          "pushedAt": "2026-12-04T16:03:28Z",
+          "updatedAt": "2026-12-05T11:28:56Z",
           "featureScore": 5,
           "matchedTerms": [
             "seed:SigNoz/signoz"
@@ -1197,9 +1197,9 @@
           "owner": "apache",
           "url": "https://github.com/apache/skywalking",
           "description": "APM, Application Performance Monitoring System",
-          "stars": 25041,
+          "stars": 25036,
           "forks": 6628,
-          "openIssues": 41,
+          "openIssues": 39,
           "language": "Java",
           "topics": [
             "apm",
@@ -1218,8 +1218,8 @@
             "zabbix"
           ],
           "license": "Apache-2.0",
-          "pushedAt": "2026-12-03T05:35:42Z",
-          "updatedAt": "2026-12-03T14:32:22Z",
+          "pushedAt": "2026-12-04T08:46:35Z",
+          "updatedAt": "2026-12-05T07:33:10Z",
           "featureScore": 4,
           "matchedTerms": [
             "seed:apache/skywalking"
@@ -1239,9 +1239,9 @@
           "owner": "grafana",
           "url": "https://github.com/grafana/grafana",
           "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
-          "stars": 78456,
-          "forks": 15072,
-          "openIssues": 3219,
+          "stars": 78462,
+          "forks": 15082,
+          "openIssues": 3193,
           "language": "Go",
           "topics": [
             "alerting",
@@ -1261,8 +1261,8 @@
             "prometheus"
           ],
           "license": "AGPL-3.0",
-          "pushedAt": "2026-12-04T04:09:14Z",
-          "updatedAt": "2026-12-04T04:00:29Z",
+          "pushedAt": "2026-12-05T09:14:40Z",
+          "updatedAt": "2026-12-05T10:45:25Z",
           "featureScore": 3,
           "matchedTerms": [
             "seed:grafana/grafana"
@@ -1310,9 +1310,9 @@
           "owner": "NVIDIA",
           "url": "https://github.com/NVIDIA/SkillEvaluator",
           "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-          "stars": 4802,
-          "forks": 499,
-          "openIssues": 41,
+          "stars": 4818,
+          "forks": 503,
+          "openIssues": 48,
           "language": "Python",
           "topics": [
             "agent-evaluation",
@@ -1337,8 +1337,8 @@
             "skills"
           ],
           "license": "Apache-2.0",
-          "pushedAt": "2026-12-03T08:32:42Z",
-          "updatedAt": "2026-12-04T03:38:42Z",
+          "pushedAt": "2026-12-05T01:32:02Z",
+          "updatedAt": "2026-12-05T11:47:55Z",
           "featureScore": 7,
           "matchedTerms": [
             "quality gate"
@@ -1352,7 +1352,7 @@
             "matches 'security'"
           ],
           "sourceQueries": [
-            "\"quality gate\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"quality gate\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         },
         {
@@ -1361,9 +1361,9 @@
           "owner": "img2threejs",
           "url": "https://github.com/img2threejs/img2threejs",
           "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
-          "stars": 22635,
-          "forks": 1917,
-          "openIssues": 129,
+          "stars": 22741,
+          "forks": 1929,
+          "openIssues": 131,
           "language": "Python",
           "topics": [
             "3d",
@@ -1379,7 +1379,7 @@
           ],
           "license": "Apache-2.0",
           "pushedAt": "2026-12-01T08:50:34Z",
-          "updatedAt": "2026-12-04T03:52:49Z",
+          "updatedAt": "2026-12-05T11:44:36Z",
           "featureScore": 6,
           "matchedTerms": [
             "quality gate"
@@ -1392,7 +1392,7 @@
             "matches 'quality'"
           ],
           "sourceQueries": [
-            "\"quality gate\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false"
+            "\"quality gate\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false"
           ]
         },
         {
@@ -1401,7 +1401,7 @@
           "owner": "SonarSource",
           "url": "https://github.com/SonarSource/sonarqube",
           "description": "Continuous Inspection",
-          "stars": 11235,
+          "stars": 11238,
           "forks": 2251,
           "openIssues": 0,
           "language": "Java",
@@ -1411,8 +1411,8 @@
             "static-analysis"
           ],
           "license": "LGPL-3.0",
-          "pushedAt": "2026-12-03T20:07:10Z",
-          "updatedAt": "2026-12-04T00:41:11Z",
+          "pushedAt": "2026-12-04T20:07:56Z",
+          "updatedAt": "2026-12-05T02:46:40Z",
           "featureScore": 6,
           "matchedTerms": [
             "seed:sonarsource/sonarqube"
@@ -1433,9 +1433,9 @@
           "owner": "aquasecurity",
           "url": "https://github.com/aquasecurity/trivy",
           "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-          "stars": 40016,
-          "forks": 991,
-          "openIssues": 360,
+          "stars": 40038,
+          "forks": 998,
+          "openIssues": 362,
           "language": "Go",
           "topics": [
             "containers",
@@ -1456,7 +1456,7 @@
           ],
           "license": "Apache-2.0",
           "pushedAt": "2026-12-03T14:52:54Z",
-          "updatedAt": "2026-12-04T02:38:05Z",
+          "updatedAt": "2026-12-05T11:44:55Z",
           "featureScore": 5,
           "matchedTerms": [
             "seed:aquasecurity/trivy"
@@ -1477,9 +1477,9 @@
           "owner": "semgrep",
           "url": "https://github.com/semgrep/semgrep",
           "description": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.",
-          "stars": 18177,
-          "forks": 1238,
-          "openIssues": 1006,
+          "stars": 18203,
+          "forks": 1242,
+          "openIssues": 1009,
           "language": "C",
           "topics": [
             "c",
@@ -1498,7 +1498,7 @@
           ],
           "license": "LGPL-2.1",
           "pushedAt": "2026-12-04T00:02:59Z",
-          "updatedAt": "2026-12-04T01:08:26Z",
+          "updatedAt": "2026-12-05T10:50:07Z",
           "featureScore": 5,
           "matchedTerms": [
             "seed:semgrep/semgrep"
@@ -1518,17 +1518,17 @@
           "owner": "ossf",
           "url": "https://github.com/ossf/scorecard",
           "description": "OpenSSF Scorecard - Security health metrics for Open Source",
-          "stars": 5894,
-          "forks": 804,
-          "openIssues": 384,
+          "stars": 5899,
+          "forks": 807,
+          "openIssues": 386,
           "language": "Go",
           "topics": [
             "openssf-scorecard",
             "scorecard"
           ],
           "license": "Apache-2.0",
-          "pushedAt": "2026-11-27T23:06:36Z",
-          "updatedAt": "2026-12-03T20:47:05Z",
+          "pushedAt": "2026-12-04T08:24:24Z",
+          "updatedAt": "2026-12-05T09:17:20Z",
           "featureScore": 4,
           "matchedTerms": [
             "seed:ossf/scorecard"
@@ -1577,7 +1577,7 @@
           "owner": "EvanLi",
           "url": "https://github.com/EvanLi/Github-Ranking",
           "description": ":star:Github Ranking:star: Github stars and forks ranking list. Github Top100 stars list of different languages. Automatically update daily. | Github",
-          "stars": 13259,
+          "stars": 13276,
           "forks": 759,
           "openIssues": 33,
           "language": "Python",
@@ -1590,8 +1590,8 @@
             "stars"
           ],
           "license": "MIT",
-          "pushedAt": "2026-12-04T04:07:56Z",
-          "updatedAt": "2026-12-04T03:38:45Z",
+          "pushedAt": "2026-12-05T04:07:46Z",
+          "updatedAt": "2026-12-05T11:17:41Z",
           "featureScore": 20,
           "matchedTerms": [
             "github ranking",
@@ -1608,7 +1608,7 @@
             "topic 'stars'"
           ],
           "sourceQueries": [
-            "\"github ranking\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false",
+            "\"github ranking\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false",
             "seed repository EvanLi/Github-Ranking"
           ]
         },
@@ -1618,8 +1618,8 @@
           "owner": "star-history",
           "url": "https://github.com/star-history/star-history",
           "description": "The de facto GitHub star history graph.",
-          "stars": 9812,
-          "forks": 382,
+          "stars": 9815,
+          "forks": 381,
           "openIssues": 10,
           "language": "TypeScript",
           "topics": [
@@ -1634,7 +1634,7 @@
           ],
           "license": "MIT",
           "pushedAt": "2026-11-01T05:41:41Z",
-          "updatedAt": "2026-12-04T03:47:23Z",
+          "updatedAt": "2026-12-05T09:02:37Z",
           "featureScore": 14,
           "matchedTerms": [
             "seed:star-history/star-history",
@@ -1648,7 +1648,7 @@
             "topic 'history'"
           ],
           "sourceQueries": [
-            "\"star history\" stars:>=3000 pushed:>=2026-09-04 archived:false fork:false",
+            "\"star history\" stars:>=3000 pushed:>=2026-09-05 archived:false fork:false",
             "seed repository star-history/star-history"
           ]
         },
@@ -1658,14 +1658,14 @@
           "owner": "gayanvoice",
           "url": "https://github.com/gayanvoice/top-github-users",
           "description": "Check your ranking in GitHub! Don't forget to star this repository.",
-          "stars": 4992,
+          "stars": 4991,
           "forks": 695,
           "openIssues": 24,
           "language": "",
           "topics": [],
           "license": "",
-          "pushedAt": "2026-12-03T23:30:48Z",
-          "updatedAt": "2026-12-03T16:19:15Z",
+          "pushedAt": "2026-12-05T05:54:02Z",
+          "updatedAt": "2026-12-04T08:48:31Z",
           "featureScore": 2,
           "matchedTerms": [
             "seed:gayanvoice/top-github-users"
@@ -1689,9 +1689,9 @@
       "owner": "google-gemini",
       "url": "https://github.com/google-gemini/gemini-cli",
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-      "stars": 109573,
-      "forks": 15073,
-      "openIssues": 784,
+      "stars": 109643,
+      "forks": 15087,
+      "openIssues": 799,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -1703,8 +1703,8 @@
         "mcp-server"
       ],
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-04T01:22:16Z",
-      "updatedAt": "2026-12-04T03:58:26Z",
+      "pushedAt": "2026-12-05T01:19:21Z",
+      "updatedAt": "2026-12-05T11:41:16Z",
       "matchedFeatures": [
         "cli-command-ux"
       ]
@@ -1715,9 +1715,9 @@
       "owner": "yt-dlp",
       "url": "https://github.com/yt-dlp/yt-dlp",
       "description": "A feature-rich command-line audio/video downloader",
-      "stars": 212717,
-      "forks": 18872,
-      "openIssues": 2765,
+      "stars": 213027,
+      "forks": 18914,
+      "openIssues": 2768,
       "language": "Python",
       "topics": [
         "cli",
@@ -1729,8 +1729,8 @@
         "yt-dlp"
       ],
       "license": "Unlicense",
-      "pushedAt": "2026-12-03T17:53:42Z",
-      "updatedAt": "2026-12-04T04:08:56Z",
+      "pushedAt": "2026-12-05T06:51:48Z",
+      "updatedAt": "2026-12-05T11:49:22Z",
       "matchedFeatures": [
         "cli-command-ux"
       ]
@@ -1741,9 +1741,9 @@
       "owner": "junegunn",
       "url": "https://github.com/junegunn/fzf",
       "description": ":cherry_blossom: A command-line fuzzy finder",
-      "stars": 84789,
-      "forks": 3465,
-      "openIssues": 341,
+      "stars": 84842,
+      "forks": 3480,
+      "openIssues": 342,
       "language": "Go",
       "topics": [
         "bash",
@@ -1759,7 +1759,7 @@
       ],
       "license": "MIT",
       "pushedAt": "2026-12-01T05:07:35Z",
-      "updatedAt": "2026-12-04T04:08:58Z",
+      "updatedAt": "2026-12-05T11:37:10Z",
       "matchedFeatures": [
         "cli-command-ux"
       ]
@@ -1770,9 +1770,9 @@
       "owner": "microsoft",
       "url": "https://github.com/microsoft/playwright",
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
-      "stars": 101723,
-      "forks": 7058,
-      "openIssues": 27,
+      "stars": 101843,
+      "forks": 7080,
+      "openIssues": 35,
       "language": "TypeScript",
       "topics": [
         "automation",
@@ -1792,8 +1792,8 @@
         "webkit"
       ],
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-04T02:34:04Z",
-      "updatedAt": "2026-12-04T04:06:08Z",
+      "pushedAt": "2026-12-05T09:01:46Z",
+      "updatedAt": "2026-12-05T11:36:57Z",
       "matchedFeatures": [
         "api-test-runner"
       ]
@@ -1804,9 +1804,9 @@
       "owner": "usebruno",
       "url": "https://github.com/usebruno/bruno",
       "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
-      "stars": 48719,
-      "forks": 3210,
-      "openIssues": 2016,
+      "stars": 48741,
+      "forks": 3218,
+      "openIssues": 2023,
       "language": "JavaScript",
       "topics": [
         "api-client",
@@ -1825,8 +1825,8 @@
         "testing-tools"
       ],
       "license": "MIT",
-      "pushedAt": "2026-12-03T12:18:05Z",
-      "updatedAt": "2026-12-04T04:00:33Z",
+      "pushedAt": "2026-12-05T09:06:33Z",
+      "updatedAt": "2026-12-05T11:17:09Z",
       "matchedFeatures": [
         "api-test-runner"
       ]
@@ -1838,7 +1838,7 @@
       "url": "https://github.com/robotframework/robotframework",
       "description": "Generic automation framework for acceptance testing and RPA",
       "stars": 12009,
-      "forks": 2593,
+      "forks": 2592,
       "openIssues": 339,
       "language": "Python",
       "topics": [
@@ -1864,9 +1864,9 @@
       "owner": "n8n-io",
       "url": "https://github.com/n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 213055,
-      "forks": 61740,
-      "openIssues": 1302,
+      "stars": 213158,
+      "forks": 61755,
+      "openIssues": 1321,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -1891,8 +1891,8 @@
         "workflow-automation"
       ],
       "license": "NOASSERTION",
-      "pushedAt": "2026-12-04T02:46:50Z",
-      "updatedAt": "2026-12-04T04:08:03Z",
+      "pushedAt": "2026-12-05T11:32:50Z",
+      "updatedAt": "2026-12-05T11:37:32Z",
       "matchedFeatures": [
         "workflow-orchestration"
       ]
@@ -1903,9 +1903,9 @@
       "owner": "apache",
       "url": "https://github.com/apache/airflow",
       "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
-      "stars": 47837,
-      "forks": 18486,
-      "openIssues": 1999,
+      "stars": 47847,
+      "forks": 18499,
+      "openIssues": 2021,
       "language": "Python",
       "topics": [
         "airflow",
@@ -1930,8 +1930,8 @@
         "workflow-orchestration"
       ],
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-04T03:37:19Z",
-      "updatedAt": "2026-12-04T04:06:48Z",
+      "pushedAt": "2026-12-05T10:29:46Z",
+      "updatedAt": "2026-12-05T10:44:51Z",
       "matchedFeatures": [
         "workflow-orchestration"
       ]
@@ -1942,9 +1942,9 @@
       "owner": "PrefectHQ",
       "url": "https://github.com/PrefectHQ/prefect",
       "description": "Prefect is a workflow orchestration framework for building resilient data pipelines in Python.",
-      "stars": 24281,
-      "forks": 2698,
-      "openIssues": 831,
+      "stars": 24287,
+      "forks": 2702,
+      "openIssues": 834,
       "language": "Python",
       "topics": [
         "automation",
@@ -1963,8 +1963,8 @@
         "workflow-engine"
       ],
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-04T00:02:58Z",
-      "updatedAt": "2026-12-03T23:31:17Z",
+      "pushedAt": "2026-12-05T08:10:37Z",
+      "updatedAt": "2026-12-05T07:33:22Z",
       "matchedFeatures": [
         "workflow-orchestration"
       ]
@@ -1975,9 +1975,9 @@
       "owner": "grafana",
       "url": "https://github.com/grafana/grafana",
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
-      "stars": 78456,
-      "forks": 15072,
-      "openIssues": 3219,
+      "stars": 78462,
+      "forks": 15082,
+      "openIssues": 3193,
       "language": "Go",
       "topics": [
         "alerting",
@@ -1997,8 +1997,8 @@
         "prometheus"
       ],
       "license": "AGPL-3.0",
-      "pushedAt": "2026-12-04T04:09:14Z",
-      "updatedAt": "2026-12-04T04:00:29Z",
+      "pushedAt": "2026-12-05T09:14:40Z",
+      "updatedAt": "2026-12-05T10:45:25Z",
       "matchedFeatures": [
         "evidence-diagnosis"
       ]
@@ -2009,9 +2009,9 @@
       "owner": "SigNoz",
       "url": "https://github.com/SigNoz/signoz",
       "description": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps.",
-      "stars": 32786,
-      "forks": 2625,
-      "openIssues": 1652,
+      "stars": 32787,
+      "forks": 2629,
+      "openIssues": 1656,
       "language": "TypeScript",
       "topics": [
         "apm",
@@ -2036,8 +2036,8 @@
         "typescript"
       ],
       "license": "NOASSERTION",
-      "pushedAt": "2026-12-03T21:36:57Z",
-      "updatedAt": "2026-12-04T02:14:57Z",
+      "pushedAt": "2026-12-04T16:03:28Z",
+      "updatedAt": "2026-12-05T11:28:56Z",
       "matchedFeatures": [
         "evidence-diagnosis"
       ]
@@ -2048,9 +2048,9 @@
       "owner": "apache",
       "url": "https://github.com/apache/skywalking",
       "description": "APM, Application Performance Monitoring System",
-      "stars": 25041,
+      "stars": 25036,
       "forks": 6628,
-      "openIssues": 41,
+      "openIssues": 39,
       "language": "Java",
       "topics": [
         "apm",
@@ -2069,8 +2069,8 @@
         "zabbix"
       ],
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-03T05:35:42Z",
-      "updatedAt": "2026-12-03T14:32:22Z",
+      "pushedAt": "2026-12-04T08:46:35Z",
+      "updatedAt": "2026-12-05T07:33:10Z",
       "matchedFeatures": [
         "evidence-diagnosis"
       ]
@@ -2081,7 +2081,7 @@
       "owner": "SonarSource",
       "url": "https://github.com/SonarSource/sonarqube",
       "description": "Continuous Inspection",
-      "stars": 11235,
+      "stars": 11238,
       "forks": 2251,
       "openIssues": 0,
       "language": "Java",
@@ -2091,8 +2091,8 @@
         "static-analysis"
       ],
       "license": "LGPL-3.0",
-      "pushedAt": "2026-12-03T20:07:10Z",
-      "updatedAt": "2026-12-04T00:41:11Z",
+      "pushedAt": "2026-12-04T20:07:56Z",
+      "updatedAt": "2026-12-05T02:46:40Z",
       "matchedFeatures": [
         "quality-gates"
       ]
@@ -2103,17 +2103,17 @@
       "owner": "ossf",
       "url": "https://github.com/ossf/scorecard",
       "description": "OpenSSF Scorecard - Security health metrics for Open Source",
-      "stars": 5894,
-      "forks": 804,
-      "openIssues": 384,
+      "stars": 5899,
+      "forks": 807,
+      "openIssues": 386,
       "language": "Go",
       "topics": [
         "openssf-scorecard",
         "scorecard"
       ],
       "license": "Apache-2.0",
-      "pushedAt": "2026-11-27T23:06:36Z",
-      "updatedAt": "2026-12-03T20:47:05Z",
+      "pushedAt": "2026-12-04T08:24:24Z",
+      "updatedAt": "2026-12-05T09:17:20Z",
       "matchedFeatures": [
         "quality-gates"
       ]
@@ -2124,9 +2124,9 @@
       "owner": "aquasecurity",
       "url": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "stars": 40016,
-      "forks": 991,
-      "openIssues": 360,
+      "stars": 40038,
+      "forks": 998,
+      "openIssues": 362,
       "language": "Go",
       "topics": [
         "containers",
@@ -2147,7 +2147,7 @@
       ],
       "license": "Apache-2.0",
       "pushedAt": "2026-12-03T14:52:54Z",
-      "updatedAt": "2026-12-04T02:38:05Z",
+      "updatedAt": "2026-12-05T11:44:55Z",
       "matchedFeatures": [
         "quality-gates"
       ]
@@ -2158,9 +2158,9 @@
       "owner": "semgrep",
       "url": "https://github.com/semgrep/semgrep",
       "description": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.",
-      "stars": 18177,
-      "forks": 1238,
-      "openIssues": 1006,
+      "stars": 18203,
+      "forks": 1242,
+      "openIssues": 1009,
       "language": "C",
       "topics": [
         "c",
@@ -2179,7 +2179,7 @@
       ],
       "license": "LGPL-2.1",
       "pushedAt": "2026-12-04T00:02:59Z",
-      "updatedAt": "2026-12-04T01:08:26Z",
+      "updatedAt": "2026-12-05T10:50:07Z",
       "matchedFeatures": [
         "quality-gates"
       ]
@@ -2190,7 +2190,7 @@
       "owner": "EvanLi",
       "url": "https://github.com/EvanLi/Github-Ranking",
       "description": ":star:Github Ranking:star: Github stars and forks ranking list. Github Top100 stars list of different languages. Automatically update daily. | Github",
-      "stars": 13259,
+      "stars": 13276,
       "forks": 759,
       "openIssues": 33,
       "language": "Python",
@@ -2203,8 +2203,8 @@
         "stars"
       ],
       "license": "MIT",
-      "pushedAt": "2026-12-04T04:07:56Z",
-      "updatedAt": "2026-12-04T03:38:45Z",
+      "pushedAt": "2026-12-05T04:07:46Z",
+      "updatedAt": "2026-12-05T11:17:41Z",
       "matchedFeatures": [
         "github-radar-generation"
       ]
@@ -2215,8 +2215,8 @@
       "owner": "star-history",
       "url": "https://github.com/star-history/star-history",
       "description": "The de facto GitHub star history graph.",
-      "stars": 9812,
-      "forks": 382,
+      "stars": 9815,
+      "forks": 381,
       "openIssues": 10,
       "language": "TypeScript",
       "topics": [
@@ -2231,7 +2231,7 @@
       ],
       "license": "MIT",
       "pushedAt": "2026-11-01T05:41:41Z",
-      "updatedAt": "2026-12-04T03:47:23Z",
+      "updatedAt": "2026-12-05T09:02:37Z",
       "matchedFeatures": [
         "github-radar-generation"
       ]
@@ -2242,14 +2242,14 @@
       "owner": "gayanvoice",
       "url": "https://github.com/gayanvoice/top-github-users",
       "description": "Check your ranking in GitHub! Don't forget to star this repository.",
-      "stars": 4992,
+      "stars": 4991,
       "forks": 695,
       "openIssues": 24,
       "language": "",
       "topics": [],
       "license": "",
-      "pushedAt": "2026-12-03T23:30:48Z",
-      "updatedAt": "2026-12-03T16:19:15Z",
+      "pushedAt": "2026-12-05T05:54:02Z",
+      "updatedAt": "2026-12-04T08:48:31Z",
       "matchedFeatures": [
         "github-radar-generation"
       ]
@@ -2261,8 +2261,8 @@
       "url": "https://github.com/microsoft/winget-cli",
       "description": "WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface).",
       "stars": 26672,
-      "forks": 1830,
-      "openIssues": 1343,
+      "forks": 1834,
+      "openIssues": 1350,
       "language": "C++",
       "topics": [
         "command-line",
@@ -2272,7 +2272,7 @@
       ],
       "license": "MIT",
       "pushedAt": "2026-12-03T22:44:35Z",
-      "updatedAt": "2026-12-04T01:32:54Z",
+      "updatedAt": "2026-12-05T10:09:02Z",
       "matchedFeatures": [
         "cli-command-ux"
       ]
@@ -2283,9 +2283,9 @@
       "owner": "simulot",
       "url": "https://github.com/simulot/immich-go",
       "description": "An alternative to the immich-CLI command that doesn't depend on nodejs installation. It tries its best for importing google photos takeout archives.",
-      "stars": 7273,
+      "stars": 7278,
       "forks": 289,
-      "openIssues": 307,
+      "openIssues": 316,
       "language": "Go",
       "topics": [
         "golang",
@@ -2297,7 +2297,7 @@
       ],
       "license": "AGPL-3.0",
       "pushedAt": "2026-11-14T18:25:12Z",
-      "updatedAt": "2026-12-03T22:11:36Z",
+      "updatedAt": "2026-12-05T08:28:19Z",
       "matchedFeatures": [
         "cli-command-ux"
       ]
@@ -2308,8 +2308,8 @@
       "owner": "yb2460",
       "url": "https://github.com/yb2460/harness-anything",
       "description": "Harness Anything - AI agent control hub: WPS, MS Office, Zotero, Photoshop, 47 CLI commands, 27 academic skills, SVG-to-PPTX",
-      "stars": 3314,
-      "forks": 231,
+      "stars": 3320,
+      "forks": 230,
       "openIssues": 33,
       "language": "Python",
       "topics": [
@@ -2325,7 +2325,7 @@
       ],
       "license": "MIT",
       "pushedAt": "2026-10-09T17:59:28Z",
-      "updatedAt": "2026-12-03T23:07:06Z",
+      "updatedAt": "2026-12-05T08:49:51Z",
       "matchedFeatures": [
         "cli-command-ux"
       ]
@@ -2336,9 +2336,9 @@
       "owner": "karatelabs",
       "url": "https://github.com/karatelabs/karate",
       "description": "Test Automation Made Simple",
-      "stars": 9020,
+      "stars": 9022,
       "forks": 2050,
-      "openIssues": 12,
+      "openIssues": 16,
       "language": "Java",
       "topics": [
         "api-testing",
@@ -2359,8 +2359,8 @@
         "webdriver"
       ],
       "license": "MIT",
-      "pushedAt": "2026-11-28T21:46:21Z",
-      "updatedAt": "2026-12-03T22:23:25Z",
+      "pushedAt": "2026-12-04T15:42:13Z",
+      "updatedAt": "2026-12-05T07:06:15Z",
       "matchedFeatures": [
         "api-test-runner"
       ]
@@ -2399,7 +2399,7 @@
       "owner": "SeleniumHQ",
       "url": "https://github.com/SeleniumHQ/selenium-ide",
       "description": "Open Source record and playback test automation for the web.",
-      "stars": 3117,
+      "stars": 3118,
       "forks": 822,
       "openIssues": 445,
       "language": "TypeScript",
@@ -2413,8 +2413,8 @@
         "webextension"
       ],
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-04T01:45:25Z",
-      "updatedAt": "2026-12-02T21:09:53Z",
+      "pushedAt": "2026-12-05T10:58:48Z",
+      "updatedAt": "2026-12-04T23:26:50Z",
       "matchedFeatures": [
         "api-test-runner"
       ]
@@ -2425,9 +2425,9 @@
       "owner": "activepieces",
       "url": "https://github.com/activepieces/activepieces",
       "description": "AI Agents & MCPs & AI Workflow Automation (~400 MCP servers for AI agents) AI Automation / AI Agent with MCPs AI Workflows & AI Agents MCPs for AI Agents",
-      "stars": 25862,
-      "forks": 4576,
-      "openIssues": 946,
+      "stars": 25884,
+      "forks": 4589,
+      "openIssues": 955,
       "language": "TypeScript",
       "topics": [
         "ai-agent",
@@ -2445,8 +2445,8 @@
         "workflows"
       ],
       "license": "NOASSERTION",
-      "pushedAt": "2026-12-03T20:54:13Z",
-      "updatedAt": "2026-12-04T03:59:51Z",
+      "pushedAt": "2026-12-05T01:27:05Z",
+      "updatedAt": "2026-12-05T11:39:58Z",
       "matchedFeatures": [
         "workflow-orchestration"
       ]
@@ -2457,7 +2457,7 @@
       "owner": "ATH-MaaS",
       "url": "https://github.com/ATH-MaaS/ComfyUI-Copilot",
       "description": "An AI-powered custom node for ComfyUI designed to enhance workflow automation and provide intelligent assistance",
-      "stars": 5602,
+      "stars": 5603,
       "forks": 373,
       "openIssues": 55,
       "language": "TypeScript",
@@ -2478,7 +2478,7 @@
       ],
       "license": "MIT",
       "pushedAt": "2026-09-11T02:19:06Z",
-      "updatedAt": "2026-12-03T17:36:10Z",
+      "updatedAt": "2026-12-05T03:45:22Z",
       "matchedFeatures": [
         "workflow-orchestration"
       ]
@@ -2489,9 +2489,9 @@
       "owner": "labring",
       "url": "https://github.com/labring/FastGPT",
       "description": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration.",
-      "stars": 30140,
-      "forks": 7389,
-      "openIssues": 107,
+      "stars": 30146,
+      "forks": 7388,
+      "openIssues": 101,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -2506,8 +2506,8 @@
         "workflow"
       ],
       "license": "NOASSERTION",
-      "pushedAt": "2026-12-04T04:08:18Z",
-      "updatedAt": "2026-12-04T03:51:47Z",
+      "pushedAt": "2026-12-05T11:50:19Z",
+      "updatedAt": "2026-12-05T06:50:28Z",
       "matchedFeatures": [
         "workflow-orchestration"
       ]
@@ -2518,9 +2518,9 @@
       "owner": "dapr",
       "url": "https://github.com/dapr/dapr",
       "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
-      "stars": 26237,
-      "forks": 2195,
-      "openIssues": 523,
+      "stars": 26232,
+      "forks": 2194,
+      "openIssues": 519,
       "language": "Go",
       "topics": [
         "ai-agents",
@@ -2539,8 +2539,8 @@
         "workflows"
       ],
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-03T18:42:22Z",
-      "updatedAt": "2026-12-03T23:19:39Z",
+      "pushedAt": "2026-12-04T21:15:09Z",
+      "updatedAt": "2026-12-05T02:44:06Z",
       "matchedFeatures": [
         "workflow-orchestration"
       ]
@@ -2551,9 +2551,9 @@
       "owner": "inngest",
       "url": "https://github.com/inngest/inngest",
       "description": "The leading workflow orchestration platform. Run stateful step functions and AI workflows on serverless, servers, or the edge.",
-      "stars": 6099,
-      "forks": 407,
-      "openIssues": 260,
+      "stars": 6100,
+      "forks": 408,
+      "openIssues": 264,
       "language": "Go",
       "topics": [
         "cli",
@@ -2566,8 +2566,8 @@
         "workflows"
       ],
       "license": "NOASSERTION",
-      "pushedAt": "2026-12-04T04:02:21Z",
-      "updatedAt": "2026-12-04T01:41:02Z",
+      "pushedAt": "2026-12-05T09:21:36Z",
+      "updatedAt": "2026-12-05T01:30:08Z",
       "matchedFeatures": [
         "workflow-orchestration"
       ]
@@ -2580,7 +2580,7 @@
       "description": "Enterprise-grade AI agent framework with multi-provider LLM management, secure knowledge bases and high-precision RAG, visual workflow orchestration, and multi-agent coordination.",
       "stars": 5850,
       "forks": 1439,
-      "openIssues": 13,
+      "openIssues": 12,
       "language": "Java",
       "topics": [
         "agent",
@@ -2591,7 +2591,7 @@
       ],
       "license": "MIT",
       "pushedAt": "2026-11-19T10:18:52Z",
-      "updatedAt": "2026-12-03T15:37:00Z",
+      "updatedAt": "2026-12-05T11:07:34Z",
       "matchedFeatures": [
         "workflow-orchestration"
       ]
@@ -2602,9 +2602,9 @@
       "owner": "dagucloud",
       "url": "https://github.com/dagucloud/dagu",
       "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
-      "stars": 4749,
-      "forks": 433,
-      "openIssues": 220,
+      "stars": 4757,
+      "forks": 434,
+      "openIssues": 244,
       "language": "Go",
       "topics": [
         "agentic-workflows",
@@ -2629,8 +2629,8 @@
         "workflow-scheduler"
       ],
       "license": "GPL-3.0",
-      "pushedAt": "2026-12-04T04:08:59Z",
-      "updatedAt": "2026-12-03T13:34:16Z",
+      "pushedAt": "2026-12-05T11:42:16Z",
+      "updatedAt": "2026-12-05T11:12:22Z",
       "matchedFeatures": [
         "workflow-orchestration"
       ]
@@ -2641,7 +2641,7 @@
       "owner": "Netflix",
       "url": "https://github.com/Netflix/maestro",
       "description": "Maestro: Netflixs Workflow Orchestrator",
-      "stars": 3863,
+      "stars": 3862,
       "forks": 315,
       "openIssues": 37,
       "language": "Java",
@@ -2669,7 +2669,7 @@
       ],
       "license": "Apache-2.0",
       "pushedAt": "2026-11-06T19:34:52Z",
-      "updatedAt": "2026-12-04T00:22:42Z",
+      "updatedAt": "2026-12-05T00:58:46Z",
       "matchedFeatures": [
         "workflow-orchestration"
       ]
@@ -2680,8 +2680,8 @@
       "owner": "foryourhealth111-pixel",
       "url": "https://github.com/foryourhealth111-pixel/Vibe-Skills",
       "description": "Intelligent Skill routing and workflow orchestration for AI agents +21.12 pp reward, 29.6% tokens on SkillsBench with DeepSeekV4Flash-VE.",
-      "stars": 3857,
-      "forks": 346,
+      "stars": 3859,
+      "forks": 347,
       "openIssues": 46,
       "language": "Python",
       "topics": [
@@ -2708,7 +2708,7 @@
       ],
       "license": "Apache-2.0",
       "pushedAt": "2026-11-09T07:33:42Z",
-      "updatedAt": "2026-12-04T03:40:17Z",
+      "updatedAt": "2026-12-05T08:03:39Z",
       "matchedFeatures": [
         "workflow-orchestration"
       ]
@@ -2719,14 +2719,14 @@
       "owner": "terramate-io",
       "url": "https://github.com/terramate-io/terramate",
       "description": "Open-source Infrastructure as Code (IaC) orchestration platform: GitOps workflows, orchestration, code generation, observability, drift detection, asset management, policies, Slack notifications, and more. Integrates with Terraform, OpenTofu, Terragrunt, Kubernetes, GitHub Actions, GitLab CI/CD, BitBucket Pipelines, and any other CI/CD platform.",
-      "stars": 3649,
+      "stars": 3648,
       "forks": 131,
-      "openIssues": 102,
+      "openIssues": 103,
       "language": "Go",
       "topics": [],
       "license": "MPL-2.0",
       "pushedAt": "2026-11-09T09:07:03Z",
-      "updatedAt": "2026-12-02T19:12:09Z",
+      "updatedAt": "2026-12-05T01:57:42Z",
       "matchedFeatures": [
         "workflow-orchestration"
       ]
@@ -2737,9 +2737,9 @@
       "owner": "img2threejs",
       "url": "https://github.com/img2threejs/img2threejs",
       "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
-      "stars": 22635,
-      "forks": 1917,
-      "openIssues": 129,
+      "stars": 22741,
+      "forks": 1929,
+      "openIssues": 131,
       "language": "Python",
       "topics": [
         "3d",
@@ -2755,7 +2755,7 @@
       ],
       "license": "Apache-2.0",
       "pushedAt": "2026-12-01T08:50:34Z",
-      "updatedAt": "2026-12-04T03:52:49Z",
+      "updatedAt": "2026-12-05T11:44:36Z",
       "matchedFeatures": [
         "quality-gates"
       ]
@@ -2766,9 +2766,9 @@
       "owner": "NVIDIA",
       "url": "https://github.com/NVIDIA/SkillEvaluator",
       "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-      "stars": 4802,
-      "forks": 499,
-      "openIssues": 41,
+      "stars": 4818,
+      "forks": 503,
+      "openIssues": 48,
       "language": "Python",
       "topics": [
         "agent-evaluation",
@@ -2793,8 +2793,8 @@
         "skills"
       ],
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-03T08:32:42Z",
-      "updatedAt": "2026-12-04T03:38:42Z",
+      "pushedAt": "2026-12-05T01:32:02Z",
+      "updatedAt": "2026-12-05T11:47:55Z",
       "matchedFeatures": [
         "quality-gates"
       ]
